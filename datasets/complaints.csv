@@ -1,0 +1,602 @@
+id,source,family,text,label,split
+b6114,bank,b6114,there is a transfer pending.,pending,train
+b6040,bank,b6040,why have i got a pending transfer? i'm confused!!,pending,validation
+b6128,bank,b6128,i am still waiting for a money transfer to process.,pending,validation
+b6008,bank,b6008,my payment shows that it is pending will i be charged more money?,pending,validation
+b6093,bank,b6093,"the transfer finally worked, but how long does it stay pending?",pending,train
+b6001,bank,b6001,"i transferred money to another country several days ago, but my transaction is still pending. i have checked that the accounts are keyed in correctly. what sees to be the problem?",pending,train
+b6065,bank,b6065,i am still waiting for a transfer to show,pending,train
+b6020,bank,b6020,i bought something on line a and the seller hasn't received the money i sent could you please tell me how long an eu transfer takes?,pending,train
+b6070,bank,b6070,my transfer has been pending for a long time now. i already double checked my account info and it is correct. why is it taking so long in <MASK> to transfer money?,pending,test
+b5998,bank,b5998,what's the time frame on eu transfers? i purchased something a couple of days ago but the seller hasn't received my payment.,pending,train
+b6015,bank,b6015,"i haven't received my transfer funds yet, where are they?",pending,train
+b6085,bank,b6085,i am still waiting for a money transfer to appear.,pending,train
+b6133,bank,b6133,can you tell me when the transfer will be completed?,pending,train
+b6056,bank,b6056,i recently purchased something and the seller says my money has not arrived yet. it was in eu's. how long does this take?,pending,train
+b6124,bank,b6124,for what reason is my transfer still pending now?,pending,train
+b6055,bank,b6055,how come i have pending transfers?,pending,train
+b6007,bank,b6007,how long do i have to wait for the transfer to be finalized?,pending,validation
+b6058,bank,b6058,"how long do eu transfers actually take? i bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet.",pending,train
+b6113,bank,b6113,why is my transfer stuck on pending?,pending,test
+b6019,bank,b6019,i sent payment with eu transfer and they still haven't received it. how long does it take?,pending,train
+b6018,bank,b6018,why is my transfer pending?,pending,train
+b6094,bank,b6094,"how long do eu transfers take? i bought something online a couple of days ago , sent the money immediately online but the seller says it is still not there yet.",pending,test
+b6025,bank,b6025,my money transfer has not yet occurred,pending,train
+b6107,bank,b6107,my transfer's stuck on pending.,pending,validation
+b6044,bank,b6044,how long does it take for pending to go through,pending,validation
+b6011,bank,b6011,how long will my transfer be pending for?,pending,train
+b6053,bank,b6053,is my transfer pending?,pending,train
+b6120,bank,b6120,"hi, i'm trying to transfer money from one country to another, but it's taking a long time! all the account information is right, so why is it taking so long?",pending,validation
+b6071,bank,b6071,my account says i have a pending transfer.,pending,train
+b6000,bank,b6000,i sent a transfer and it has been pending for awhile. how long will it stay pending?,pending,validation
+b6125,bank,b6125,the seller of the items i bought online the other day hasn't received the eu transfer yet. how long do these usually take?,pending,train
+b6034,bank,b6034,i have an outgoing transaction,pending,validation
+b6108,bank,b6108,"hello, i went ahead and checked my account details to be sure, and they are definitely correct.  i've had a transfer pending for a while, and i can't understand why it hasn't gone through yet.",pending,train
+b6016,bank,b6016,i'm confused as to why my transfer is still listed as pending on the website.,pending,validation
+b5993,bank,b5993,"how long do transfers take, mine just says pending?",pending,train
+b6116,bank,b6116,how much longer do i have to wait until my transaction is complete? i transferred money to another country many hours ago and the transaction is still pending.,pending,train
+b6123,bank,b6123,"what does it mean when a transfer is ""pending""?",pending,train
+b6135,bank,b6135,i'm still waiting for a money transfer to show.,pending,train
+b6031,bank,b6031,"i bought something online a couple days ago, sent the money immediately online but the seller says it's still not there yet. how long do eu transfers actually take?",pending,train
+b6005,bank,b6005,why does my transfer say it is pending?,pending,train
+b5999,bank,b5999,when will the transaction post to my account?,pending,train
+b6104,bank,b6104,i have an outgoing transfer,pending,train
+b6074,bank,b6074,how long does it take for pending transfer transactions to post?,pending,train
+b6129,bank,b6129,i have a transfer that was approved that i'm urgently waiting for. how long am i supposed to wait for it?,pending,train
+b6045,bank,b6045,the transfer went through but now it has been pending for quite a while. i need this to go through already,pending,train
+b6082,bank,b6082,i have a trasnger that is pending and wondered about it.,pending,train
+b6130,bank,b6130,"how long does the ""pending"" period of a transfer take?",pending,train
+b6097,bank,b6097,i don't see a money transfer yet,pending,test
+b5989,bank,b5989,"i put in money for vacation and its not showing. i need that money today, how long will it take",pending,test
+b6062,bank,b6062,i transfered and yet it is still pending,pending,train
+b7533,bank,b7533,why wouldn't a transfer go through?,failed,validation
+b7532,bank,b7532,why was my transaction declined?,failed,train
+b7440,bank,b7440,i believe that my transfer hasn't gone through.,failed,train
+b7454,bank,b7454,i've been trying to do a transfer multiple times and have failed? is the system down?,failed,train
+b7551,bank,b7551,i am trying to transfer money and something is going wrong.,failed,train
+b7494,bank,b7494,"my transfer did not work, what was the reason?",failed,train
+b7492,bank,b7492,why didn't this transfer work?,failed,train
+b7543,bank,b7543,i need assistance completing a transfer. i'm trying to purchase a flat and need the money for the initial mortgage payment. i keep getting an error and the transfer is not going through. what is going on here?,failed,train
+b7561,bank,b7561,i've tried completing a very standard transfer and have already attempted it <MASK> times. what's going on here? is there a problem with your system?,failed,train
+b7513,bank,b7513,"my transfer failed, why?",failed,train
+b7512,bank,b7512,i'm trying to purchase a flat but i need my first payment for my mortgage to go through first. i keep getting an error. i'm not sure what is going on but i need help making this transfer.,failed,test
+b7473,bank,b7473,can you tell my why my funds transfer did not work properly?,failed,validation
+b7497,bank,b7497,what went wrong when i tried to do my transfer?,failed,validation
+b7495,bank,b7495,what do i need to do to correct this failed transfer?,failed,train
+b7459,bank,b7459,my transfer failed.  help!,failed,validation
+b7470,bank,b7470,why did the transfer fail when i attempted to do it earlier?,failed,train
+b7455,bank,b7455,i have tried sending a standard transfer five times and it hasn't gone through. what is the problem?,failed,train
+b7447,bank,b7447,why hasn't my transfer gone through,failed,validation
+b7560,bank,b7560,why do i have a failed transfer,failed,test
+b7484,bank,b7484,can you please assist me in completing a transfer? i'm trying and i keep getting an error. i'm trying to purchase a flat and pay the initial mortgage payment. all i keep getting is an error. can you find out what's happening here?,failed,train
+b7553,bank,b7553,"i can't transfer any money from my account to my friend's account, it keeps rejecting it. can you tell me why? i have enough funds in my account to transfer.",failed,train
+b7432,bank,b7432,"i have made <MASK> attempts to make a very standard survey, yet i can't get it to work. what is the problem? is there an issue related to your system?",failed,validation
+b7537,bank,b7537,i tried to do a transfer but it didn't go through.,failed,validation
+b7464,bank,b7464,my transfer didn't work! help!,failed,train
+b7517,bank,b7517,i tried to transfer money but it didn't go through,failed,train
+b7528,bank,b7528,i've been trying to make a transfer and it doesn't seem to be working. (<MASK> times) what is wrong with your system?,failed,train
+b7444,bank,b7444,did  my transfer fail?,failed,validation
+b7446,bank,b7446,i was unable to transfer money from my account.,failed,test
+b7438,bank,b7438,a transfer could not be completed.,failed,validation
+b7558,bank,b7558,"when i tried to transfer funds to my friend today i was unable to do so, why?",failed,train
+b7479,bank,b7479,is there a reason my transfer failed?,failed,train
+b7439,bank,b7439,what would cause a transfer failure?,failed,train
+b7542,bank,b7542,"hi, can you tell me why my transfer keeps being rejected? i've been trying to send money to my friends this morning but failed every time and i have no idea why?",failed,train
+b7504,bank,b7504,i couldnt transfer money from my account.,failed,train
+b7526,bank,b7526,hello. i'm trying to transfer some money to a friend but it keeps getting rejected. can you help me?,failed,train
+b7545,bank,b7545,why was i unable to complete my transfer?,failed,train
+b7529,bank,b7529,why are my transfers not going through.  i have tried over <MASK> times to get it to work.  this is just a simple transfer.  is something else causing this in the system?  is it broken?,failed,train
+b7428,bank,b7428,what is happening?  i have tried to transfer money <MASK>x already.  is the system down?  this shouldnt be happening as this is a basic transfer.,failed,train
+b7506,bank,b7506,i've already tried <MASK> times to complete a transfer that's just standard. what's the deal? is your system down at this time?,failed,train
+b7490,bank,b7490,"errors keep showing up every time i try to make this transfer and i am on a time crunch,  could you please help.",failed,test
+b7468,bank,b7468,why can't i make a transfer?,failed,train
+b7452,bank,b7452,why did my transfer not work?,failed,validation
+b7488,bank,b7488,"my card couldn't complete a transfer, why?",failed,train
+b7550,bank,b7550,i think youre system may be broken because i have tried transfer money <MASK>x and it isnt working!  i'm not doing anything complicated it is what i usually do.,failed,train
+b7521,bank,b7521,my transfer didn't work how come?,failed,train
+b7472,bank,b7472,"so, i am in the middle of purchasing a flat. i need the money for the first mortgage payment and it is not going through. i keep receiving an error. can you find out what's going on and help me complete this transfer?",failed,train
+b7443,bank,b7443,transfer has failed.,failed,train
+b7514,bank,b7514,my transfer is failing when i try to do it.,failed,train
+b7467,bank,b7467,why won't my transfer go through?,failed,train
+b7450,bank,b7450,"hi, i am currently in the process of buying a flat and i am waiting for the mortgage to go through but it keeps showing up as an error.  do you know what could be causing this and can you help me get the money over.",failed,test
+b2799,bank,b2799,i tried doing an in country transfer earlier this week. i thought it would be there by now but i still don't see the money. can you check the status on my transfer?,missing,train
+b2753,bank,b2753,why is it taking so long for a transfer to complete!,missing,train
+b2754,bank,b2754,why is my transfer taking so long to complete?,missing,train
+b2837,bank,b2837,what is the time for a transfer?,missing,train
+b2855,bank,b2855,i just sent money but the person i sent it to doesn't see it. what happened?,missing,train
+b2776,bank,b2776,why can't the person i sent the money transfer to see it?,missing,train
+b2833,bank,b2833,why doesn't the person i sent money to see that transfer yet?,missing,train
+b2802,bank,b2802,i transferred some money but it hasn't arrived.,missing,train
+b2807,bank,b2807,why didn't my transfer get to the recipient?,missing,train
+b2806,bank,b2806,when will i get my money? it's been too long.,missing,validation
+b2860,bank,b2860,how long will a transaction to a friend take?,missing,train
+b2835,bank,b2835,how long will it be  before the person i sent money to is able to see it?,missing,train
+b2749,bank,b2749,two days ago i did a transfer to another account within the country.  it doesn't appear the transfer went through.  i have verified the account number several times.  could you please check on this for me?,missing,train
+b2713,bank,b2713,i don't see the transaction i made to a friend on my account.,missing,train
+b2743,bank,b2743,"how much time do transfers take? i sent money to a friend who needs it fast. it's been hours, and the money has not gone through.",missing,train
+b2727,bank,b2727,"how long does it take to transfer money, my retailer is waiting",missing,train
+b2767,bank,b2767,i set up a payment to a new payee and sent some money but the person i'm sending it to has not received it.  can you check where the money is?,missing,train
+b2728,bank,b2728,"i sent money to someone but they haven't gotten it, what's going on?",missing,train
+b2838,bank,b2838,i dont see my reciept,missing,train
+b2722,bank,b2722,how long will it take for my transfer to arrive?,missing,train
+b2758,bank,b2758,why hasn't my friend received the money i sent them yet?,missing,train
+b2865,bank,b2865,the money i transferred didnt arrive,missing,train
+b2717,bank,b2717,i am having an issue with an in country transfer i did a few days ago. it has yet to appear in my account. i have checked to be sure that all account information is correct multiple times. what is taking the transfer so long?,missing,train
+b2714,bank,b2714,why has a transaction to a friend been delayed?,missing,train
+b2842,bank,b2842,i transferred some money to a friend of mine who urgently needs some money right now. how long will it take to get to her?,missing,validation
+b2716,bank,b2716,where is my last money transaction,missing,validation
+b2710,bank,b2710,why isn't the recipient seeing the transaction? i just sent the money.,missing,train
+b2812,bank,b2812,"hi, i sent my landlord my rent money a few days ago and while everything seems good on my end he says that he never got the money. i double checked the account number and it's correct. can you help me figure this out?",missing,validation
+b2707,bank,b2707,i transferred money but the recipient does not see the funds in their account?,missing,test
+b2811,bank,b2811,my transaction has not been received. when are you going to process it?,missing,test
+b2729,bank,b2729,"how long does it take for transfers to process?  i sent funds to a friend, and she says that she has not yet received anything.",missing,train
+b2788,bank,b2788,i have not received the completed transaction.,missing,train
+b2830,bank,b2830,"i have checked the account information several times to be sure that it is correct, but the in country transfer i did a few days ago still has not appeared! what is the hold up?",missing,train
+b2774,bank,b2774,"i've waited <MASK> days for a transfer to reach a retailers account, am i going to have to wait longer.",missing,train
+b2815,bank,b2815,i did a money transaction and dont have a receipt,missing,train
+b2798,bank,b2798,where has my transferred money gone?,missing,test
+b2773,bank,b2773,"i'm trying to make a payment to my new landlord. even though the payment was sent a few days ago, it isn't clearing on their side. can you verify that payment has been made?",missing,train
+b2740,bank,b2740,money is not in recipients account.,missing,train
+b2700,bank,b2700,my money transaction can't be seen by the person i sent it to,missing,validation
+b2793,bank,b2793,the recipient doesn't see the money transaction i made,missing,train
+b2810,bank,b2810,i payed my rent to my landlord a few days ago and he is saying the it never went though. everything looks good to me and i even double checked the account number. i don't know what could be causing the confusion. can you help me please?,missing,test
+b2822,bank,b2822,recipient has not received the money,missing,validation
+b2834,bank,b2834,"how long does it take for transfers to be approved?  i sent funds to my girlfriend, and she says that she has not seen any approved funds in her account.",missing,validation
+b2843,bank,b2843,"i sent a payment, but the person i sent it to says they don't have it",missing,validation
+b2724,bank,b2724,i sent a payment but it isn't showing up in the app,missing,train
+b2845,bank,b2845,"i need to verify a payment to my new landlord. i transferred the first rent payment a few days ago. while it shows on my side, the landlord is saying he hasn't received it yet. can you verify that it has processed?",missing,train
+b2850,bank,b2850,why hasn't my transaction arrived to my friend yet?,missing,validation
+b2857,bank,b2857,why hasn't the transaction i did arrive yet?,missing,test
+b2764,bank,b2764,"i have done a transfer within the country a couple days ago, but it's still not there yet. can you please check what's going on with that, the account number definitely is the right one, i've checked that several times already.",missing,train
+b2734,bank,b2734,why hasn't my transaction arrived?,missing,validation
+b7237,bank,b7237,i had an unexpected fee,fees,train
+b7299,bank,b7299,does it cost anything to buy something from another country? like is there going to be hidden transfer fees or currency conversion fees?,fees,train
+b7313,bank,b7313,i think i have an extra transfer charge.,fees,train
+b7221,bank,b7221,"i thought transfers were free, why was i charged?",fees,train
+b7317,bank,b7317,i did a transfer and was charged a fee that should not have been charged!,fees,train
+b7326,bank,b7326,this transfer incurred a fee that i don't think is right.,fees,train
+b7246,bank,b7246,why was a extra fee added to my account for transfer ?,fees,train
+b7303,bank,b7303,why are there additional fees for transfers?,fees,train
+b7275,bank,b7275,why was i charged a fee to transfer money?,fees,train
+b7192,bank,b7192,"i transferred money, but i think i've been charged a fee for it?",fees,train
+b7284,bank,b7284,why is there an extra fee on a transfer?,fees,train
+b7270,bank,b7270,i made a transfer and the person i transferred the money to didn't receive the right amount? why did this happen and how do i get the rest of the money to them?,fees,train
+b7202,bank,b7202,"i made a transfer and the receiver did not get the right amount its lesser than what it should be,now i have to transfer more money to make up for the missing amount . can you please help me about this, what should be done",fees,validation
+b7251,bank,b7251,am i charged a fee to transfer funds?,fees,validation
+b7307,bank,b7307,i made a transfer and was charged an extra fee!,fees,validation
+b7176,bank,b7176,"a transfer i sent was received in less than the full amount i originally sent, and now i have to send additional funds to cover the full amount. what happened?",fees,train
+b7297,bank,b7297,i noticed that there was an extra charge fee on my account. could you explain to me why?,fees,train
+b7185,bank,b7185,i got charged a fee for transferring money.,fees,validation
+b7236,bank,b7236,this isn't fair! i thought transfers could be made for free. i just made  a purchase online from abroad and now see some strange fee that i've never seen before.,fees,train
+b7306,bank,b7306,"i transferred money to a receiver within the eu and they received a lesser amount than expected.  now i will have to send additional money to the receiver in order to make up the difference.  i'm not sure what went wrong, can you please advise?",fees,train
+b7190,bank,b7190,i got an unexpected charge on my transfers. how can i correct this?,fees,test
+b7191,bank,b7191,why am i seeing a transfer fee on my bank statement?,fees,train
+b7216,bank,b7216,why am i being charged for transfers? are they not free?,fees,validation
+b7274,bank,b7274,can you elaborate on why i have an extra charge just for transferring?,fees,test
+b7329,bank,b7329,"i just moved overseas and i noticed that you are charging me more fees.  i am a loyal customer, is this how you expect to keep customers?",fees,train
+b7180,bank,b7180,"i made a transfer and the receiver said an amount was received, but less than the right amount. i now have to transfer more to get the remainder to the receiver. can you tell me about this. what's been going on?",fees,train
+b7177,bank,b7177,should i be seeing a fee applied for my money transfer?,fees,test
+b7265,bank,b7265,"i made a transfer and according to the receiver ""they haven't received the right amount"" its lesser than it should be.now i have to transfer more money to make up for the missing amount . can you please help me about this,what should be done",fees,train
+b7179,bank,b7179,"i made a transfer and the receiver said an amount was received, but not exactly the same as the right amount. i now have to transfer more to get the remainder to the receiver. can you alert me about this. what's been happening?",fees,train
+b7173,bank,b7173,why did it cost money to transfer funds?,fees,train
+b7301,bank,b7301,i just transferred some money. why was i charged a fee?,fees,train
+b7170,bank,b7170,i transferred money from one account to another account and i charged a fee for it. why is that?,fees,test
+b7199,bank,b7199,i did a transfer and was charged a fee that i shouldn't have been!,fees,train
+b7285,bank,b7285,"hi,  i have transferred money but beneficiary's account is credited with less amount. now i have transfer the difference of the amount. i think there is some issue, could you please look into this.",fees,train
+b7239,bank,b7239,i thought you guys offered free transfers. why was i charged?,fees,validation
+b7262,bank,b7262,i thought transfers were free of charge.  i bought something abroad and got charged a ridiculous fee. how do i get this problem fixed.,fees,train
+b7217,bank,b7217,why was i charged this extra fee while doing a transfer?,fees,train
+b7203,bank,b7203,does transferring money have a fee?,fees,validation
+b7243,bank,b7243,i tried to transfer money to a receiver and they didn't get the right amount. what is going on and who do i contact to help me?,fees,validation
+b7226,bank,b7226,a receiver let me know that they didn't receive the full transfer i completed and that it was actually a bit less than what i sent. at this point i have to make another transfer to make up for the amount missing. can you please follow up with what's going  on here?,fees,train
+b7206,bank,b7206,why is there a fee for the transfer i made?,fees,train
+b7163,bank,b7163,i didn't know there was a charge for tranferring. what is the charge?,fees,train
+b7257,bank,b7257,why am i seeing a fee for transferring money?,fees,validation
+b7314,bank,b7314,"i usually don't get charged for transfers, why was i this month?",fees,test
+b7279,bank,b7279,"so, i see a strange fee that i've never seen before after making an online purchase from abroad. i was under the impression transfers could be made for free. i don't think this seems fair.",fees,train
+b7259,bank,b7259,i used this account a lot during the last month to manage my payments for my new place abroad. seems that suddenly fees have increased? shouldn't you instead reward your frequent customers instead of putting an additional fee suddenly?!,fees,train
+b7212,bank,b7212,"i thought i can make transfers for free, this is not fair. i bought something online from abroad and there was some weird additional fee that i've never seen before?",fees,train
+b7187,bank,b7187,why was i charged for transferring money?,fees,train
+b7309,bank,b7309,next time maybe let people know that buying things from another country costs extra. i used my card to purchase an item from another country and i was charged for the item and also an extra fee it looks like. i wasnt aware of this and i think i should get a refund.,fees,validation
+b7293,bank,b7293,i have a service fee that i've never seen before. it showed up after i bought something from an international seller online.,fees,train
+b1748,bank,b1748,what if i type in the wrong pin too many times?,blocked,validation
+b1671,bank,b1671,"i locked myself out of my account, how do i unblock my pin?",blocked,test
+b1707,bank,b1707,i entered in the wrong pin.  please help me unlock my account.,blocked,validation
+b1736,bank,b1736,how come i got blocked for entering wrong pins?,blocked,train
+b1677,bank,b1677,i attempted to enter my pin to many times.,blocked,train
+b1712,bank,b1712,what is the procedure of unblocking my pin?,blocked,train
+b1737,bank,b1737,what should i do if i have used all of my pin tries?,blocked,validation
+b1733,bank,b1733,how do i get unblocked?,blocked,train
+b1714,bank,b1714,"i logged in wrong and am blocked, how do i log in?",blocked,test
+b1678,bank,b1678,i forgot my pin and now it is blocked.,blocked,train
+b1767,bank,b1767,"i am blocked now because i entered the wrong pin, need help.",blocked,train
+b1703,bank,b1703,what is the process for unlocking the pin?,blocked,validation
+b1751,bank,b1751,how many times can i enter a wrong pin before it is blocked?,blocked,validation
+b1780,bank,b1780,i punched in the wrong pin too many times and i'm locked out.,blocked,test
+b1685,bank,b1685,when i was drunk i got my card stuck in your machine because i mis-typed my pin. what do i need to do to get it restored?,blocked,validation
+b1667,bank,b1667,i have exceeded the number of pin attempts,blocked,train
+b1739,bank,b1739,i forgot what my pin number is and now am blocked can you help me get in?,blocked,train
+b1693,bank,b1693,help me unblock my pin.,blocked,train
+b1772,bank,b1772,"i was blocked by using the wrong pin too many times, can you help me?",blocked,train
+b1720,bank,b1720,"my pin can't access my card, can you help?.",blocked,validation
+b1761,bank,b1761,"my pin seems to be blocked, help me access it?",blocked,train
+b1779,bank,b1779,i tried my pin too many times,blocked,train
+b1679,bank,b1679,can someone assist me with explaining how i can unblock my pin?,blocked,validation
+b1698,bank,b1698,i need my pin unlocked.,blocked,train
+b1734,bank,b1734,"i blocked my card by mistake, how do i unblock it?",blocked,train
+b1760,bank,b1760,is there a number to call to get my pin unblocked?,blocked,train
+b1776,bank,b1776,can you unblock my pin because i put the wrong one too many times.,blocked,train
+b1689,bank,b1689,what steps do i take to unblock my pin?,blocked,train
+b1711,bank,b1711,where can i go to get my pin unblocked?,blocked,train
+b1775,bank,b1775,i entered the pin incorrectly too many times and now it is blocked. can you help?,blocked,train
+b1745,bank,b1745,i entered my pin wrong  too many times.,blocked,train
+b1682,bank,b1682,i tried my pin too many times and now my card won't work!,blocked,train
+b1697,bank,b1697,i tried entering my pin several times incorrectly. why isn't my pin working?,blocked,train
+b1750,bank,b1750,can i unblock my pin using the app?,blocked,test
+b1676,bank,b1676,can someone help me unblock my pin?,blocked,train
+b1700,bank,b1700,how do i take a block off my card?,blocked,validation
+b1729,bank,b1729,"my card got blocked, how do i reset?",blocked,test
+b1732,bank,b1732,what do i do if i have exceeded all my pin tries?,blocked,train
+b1695,bank,b1695,how can i get my pin unblocked?,blocked,train
+b1709,bank,b1709,why was my pin blocked?,blocked,train
+b1672,bank,b1672,my pin tries have run out. now what?,blocked,train
+b1722,bank,b1722,"
+how do i unblock my pin?",blocked,train
+b1731,bank,b1731,is there a way to reset my pin?,blocked,train
+b1706,bank,b1706,"my pin is locked, how do i unlock it?",blocked,train
+b1702,bank,b1702,what do i do if i forgot my pin?,blocked,train
+b1683,bank,b1683,i entered a wrong pin too many times. how can i fix this?,blocked,train
+b1777,bank,b1777,i need a new pin number.,blocked,train
+b1701,bank,b1701,will you help me unblock my pin after putting in the wrong pin too many times?,blocked,train
+b1723,bank,b1723,what happens if i forget my pin?,blocked,validation
+b1674,bank,b1674,"after inputting the wrong pin too many times, can you now help me unblock my pin?",blocked,train
+b6901,bank,b6901,if i want to change my pin number can i directly from an atm?,change,train
+b6928,bank,b6928,i must change my pin as soon as possible.,change,test
+b6930,bank,b6930,where do i need to go to change my pin?,change,train
+b6972,bank,b6972,how can i change my old pin to a new one?,change,train
+b6887,bank,b6887,i need to make my card pin a different number,change,train
+b6923,bank,b6923,i am on vacation in spain and need to change my pin.,change,validation
+b6945,bank,b6945,how can i set a new pin.,change,train
+b6990,bank,b6990,what atms will allow me to change my pin?,change,validation
+b6914,bank,b6914,can i change my pin without going to a bank?,change,train
+b6938,bank,b6938,can you tell me where  can change my pin?,change,train
+b6936,bank,b6936,where can i change my pin?,change,test
+b7002,bank,b7002,"if i am not in the country and i need to change my pin, how can this be done?",change,train
+b6893,bank,b6893,"if i wanted to change my pin, how would i do that?",change,train
+b6973,bank,b6973,changing my pin,change,train
+b6992,bank,b6992,do i have to go to an actual bank to change my pin?,change,train
+b6894,bank,b6894,if i want to select a new pin what do i do?,change,train
+b6959,bank,b6959,what steps do i have to take to change my pin?,change,train
+b6939,bank,b6939,can i change my pin at a cash machine?,change,train
+b6998,bank,b6998,can i change my pin on holiday?,change,train
+b6883,bank,b6883,is it possible for me to change my pin number?,change,train
+b6909,bank,b6909,can i change my pin?,change,train
+b6927,bank,b6927,i'm travelling abroad but i've run into a situation where i need to change my pin immediately. can i do this from here?,change,train
+b6949,bank,b6949,how do i change my card pin?,change,validation
+b6981,bank,b6981,i want to replace my current pin.,change,validation
+b6907,bank,b6907,i want to choose a new pin.,change,train
+b6925,bank,b6925,can i change my pin in austria?,change,train
+b6988,bank,b6988,how do i change my pin while traveling?,change,validation
+b6976,bank,b6976,can i change my pin without going to a bank branch?,change,train
+b6919,bank,b6919,can i change my pin at a nearby atm when in spain? i think someone saw my pin and i need to change it but am on vacation.,change,train
+b6983,bank,b6983,are their certain cash machines where i can change my pin?,change,test
+b6895,bank,b6895,how can i change my pin without going to the bank?,change,train
+b6898,bank,b6898,where can i update my pin number?,change,test
+b6955,bank,b6955,i'm on vacation in europe but i desperately need to change my pin. can i do this from abroad?,change,validation
+b6905,bank,b6905,can i change my pin without being physically present?,change,train
+b6999,bank,b6999,what is the process to change my pin?,change,train
+b6974,bank,b6974,can i get a new pin number at any atm using my card?,change,validation
+b6966,bank,b6966,may i change my pin?,change,train
+b6913,bank,b6913,which atm's am i able to change my pin?,change,train
+b6960,bank,b6960,i want to change my pin number from an atm. is this possible?,change,train
+b6948,bank,b6948,"i can't freeze my account as i need the card as i am traveling, how do i change my pin?",change,validation
+b6892,bank,b6892,can i change my pin at my local bank?,change,train
+b6916,bank,b6916,which countries can i change my pin in?,change,train
+b6908,bank,b6908,is there a way yo change my pin?,change,test
+b6953,bank,b6953,your atm pin can be changed at any visa or mastercard atm with pin services. certain countries don't support atm pin changes.,change,train
+b6911,bank,b6911,what cash machines will let me change my pin?,change,train
+b7003,bank,b7003,what do i have to do to change my pin?,change,validation
+b6994,bank,b6994,can i change my card pin?,change,train
+b6888,bank,b6888,can i change my pin abroad?,change,train
+b6947,bank,b6947,are there cash machines where i can change my pin?,change,validation
+b6952,bank,b6952,am i able to change my pin at certain cash machines?,change,train
+s300-0,written,s300,le transfert reste en attente,pending,train
+s300-1,written,s300,bjr le transfert reste en attente,pending,train
+s300-2,written,s300,le transfert reste en attente ce matin,pending,train
+s300-3,written,s300,"help, le transfert reste en attente again",pending,train
+s300-4,written,s300,le transfert reste en attente svp aidez moi,pending,train
+s305-0,written,s305,my momo still pending,pending,train
+s305-1,written,s305,salut my momo still pending,pending,train
+s305-2,written,s305,my momo still pending depuis hier,pending,train
+s305-3,written,s305,"bjr, my momo still pending ici au quartier",pending,train
+s305-4,written,s305,my momo still pending svp aidez moi,pending,train
+s310-0,written,s310,ça tourne depuis hier rien ne passe,pending,train
+s310-1,written,s310,salut ça tourne depuis hier rien ne passe,pending,train
+s310-2,written,s310,ça tourne depuis hier rien ne passe ici au quartier,pending,train
+s310-3,written,s310,"help, ça tourne depuis hier rien ne passe sur OM",pending,train
+s310-4,written,s310,ça tourne depuis hier rien ne passe svp aidez moi,pending,train
+s315-0,written,s315,money di hang for road,pending,train
+s315-1,written,s315,help money di hang for road,pending,train
+s315-2,written,s315,money di hang for road ce matin,pending,train
+s315-3,written,s315,"abeg, money di hang for road sur momo",pending,train
+s315-4,written,s315,money di hang for road svp aidez moi,pending,train
+s320-0,written,s320,toujours en cours sur mon écran,pending,train
+s320-1,written,s320,salut toujours en cours sur mon écran,pending,train
+s320-2,written,s320,toujours en cours sur mon écran ici au quartier,pending,train
+s320-3,written,s320,"help, toujours en cours sur mon écran sur OM",pending,train
+s320-4,written,s320,toujours en cours sur mon écran svp aidez moi,pending,train
+s325-0,written,s325,transfer don hang again,pending,train
+s325-1,written,s325,pls transfer don hang again,pending,train
+s325-2,written,s325,transfer don hang again au point de vente,pending,train
+s325-3,written,s325,"abeg, transfer don hang again again",pending,train
+s325-4,written,s325,transfer don hang again svp aidez moi,pending,train
+s330-0,written,s330,envoi bloqué au traitement,pending,train
+s330-1,written,s330,pardon envoi bloqué au traitement,pending,train
+s330-2,written,s330,envoi bloqué au traitement ici au quartier,pending,train
+s330-3,written,s330,"help, envoi bloqué au traitement sur momo",pending,train
+s330-4,written,s330,envoi bloqué au traitement svp aidez moi,pending,train
+s335-0,written,s335,il affiche pending depuis midi,pending,validation
+s335-1,written,s335,svp il affiche pending depuis midi,pending,validation
+s335-2,written,s335,il affiche pending depuis midi au point de vente,pending,validation
+s335-3,written,s335,"salut, il affiche pending depuis midi again",pending,validation
+s335-4,written,s335,il affiche pending depuis midi svp aidez moi,pending,validation
+s340-0,written,s340,why is this still processing,pending,test
+s340-1,written,s340,salut why is this still processing,pending,test
+s340-2,written,s340,why is this still processing ce matin,pending,test
+s340-3,written,s340,"help, why is this still processing sur momo",pending,test
+s340-4,written,s340,why is this still processing svp aidez moi,pending,test
+s345-0,written,s345,momo bloqué depuis morning,pending,test
+s345-1,written,s345,abeg momo bloqué depuis morning,pending,test
+s345-2,written,s345,momo bloqué depuis morning sur momo,pending,test
+s345-3,written,s345,"bjr, momo bloqué depuis morning sur OM",pending,test
+s345-4,written,s345,momo bloqué depuis morning svp aidez moi,pending,test
+s350-0,written,s350,mon envoi a échoué,failed,train
+s350-1,written,s350,help mon envoi a échoué,failed,train
+s350-2,written,s350,mon envoi a échoué again,failed,train
+s350-3,written,s350,"pardon, mon envoi a échoué au point de vente",failed,train
+s350-4,written,s350,mon envoi a échoué svp aidez moi,failed,train
+s355-0,written,s355,transfer no go through,failed,train
+s355-1,written,s355,svp transfer no go through,failed,train
+s355-2,written,s355,transfer no go through sur OM,failed,train
+s355-3,written,s355,"pardon, transfer no go through again",failed,train
+s355-4,written,s355,transfer no go through svp aidez moi,failed,train
+s360-0,written,s360,ça dit transaction échouée,failed,test
+s360-1,written,s360,abeg ça dit transaction échouée,failed,test
+s360-2,written,s360,ça dit transaction échouée ce matin,failed,test
+s360-3,written,s360,"bonsoir, ça dit transaction échouée again",failed,test
+s360-4,written,s360,ça dit transaction échouée svp aidez moi,failed,test
+s365-0,written,s365,money came back after the transfer,failed,validation
+s365-1,written,s365,hello money came back after the transfer,failed,validation
+s365-2,written,s365,money came back after the transfer ce matin,failed,validation
+s365-3,written,s365,"salut, money came back after the transfer sur momo",failed,validation
+s365-4,written,s365,money came back after the transfer svp aidez moi,failed,validation
+s370-0,written,s370,mon transfert a été annulé seul,failed,train
+s370-1,written,s370,help mon transfert a été annulé seul,failed,train
+s370-2,written,s370,mon transfert a été annulé seul à Douala,failed,train
+s370-3,written,s370,"hello, mon transfert a été annulé seul sur OM",failed,train
+s370-4,written,s370,mon transfert a été annulé seul svp aidez moi,failed,train
+s375-0,written,s375,je valide et ça me dit échec,failed,train
+s375-1,written,s375,svp je valide et ça me dit échec,failed,train
+s375-2,written,s375,je valide et ça me dit échec au point de vente,failed,train
+s375-3,written,s375,"pardon, je valide et ça me dit échec ce matin",failed,train
+s375-4,written,s375,je valide et ça me dit échec svp aidez moi,failed,train
+s380-0,written,s380,it failed when I pressed send,failed,train
+s380-1,written,s380,pls it failed when I pressed send,failed,train
+s380-2,written,s380,it failed when I pressed send au point de vente,failed,train
+s380-3,written,s380,"salut, it failed when I pressed send sur momo",failed,train
+s380-4,written,s380,it failed when I pressed send svp aidez moi,failed,train
+s385-0,written,s385,mon argent est revenu direct,failed,train
+s385-1,written,s385,help mon argent est revenu direct,failed,train
+s385-2,written,s385,mon argent est revenu direct sur OM,failed,train
+s385-3,written,s385,"bjr, mon argent est revenu direct là",failed,train
+s385-4,written,s385,mon argent est revenu direct svp aidez moi,failed,train
+s390-0,written,s390,échec encore après validation,failed,train
+s390-1,written,s390,help échec encore après validation,failed,train
+s390-2,written,s390,échec encore après validation ici au quartier,failed,train
+s390-3,written,s390,"abeg, échec encore après validation sur OM",failed,train
+s390-4,written,s390,échec encore après validation svp aidez moi,failed,train
+s395-0,written,s395,transfer don fail twice,failed,test
+s395-1,written,s395,hello transfer don fail twice,failed,test
+s395-2,written,s395,transfer don fail twice à Douala,failed,test
+s395-3,written,s395,"abeg, transfer don fail twice sur momo",failed,test
+s395-4,written,s395,transfer don fail twice svp aidez moi,failed,test
+s400-0,written,s400,mon frère n'a rien reçu,missing,train
+s400-1,written,s400,svp mon frère n'a rien reçu,missing,train
+s400-2,written,s400,mon frère n'a rien reçu again,missing,train
+s400-3,written,s400,"salut, mon frère n'a rien reçu au point de vente",missing,train
+s400-4,written,s400,mon frère n'a rien reçu svp aidez moi,missing,train
+s405-0,written,s405,debited but she got nothing,missing,validation
+s405-1,written,s405,bjr debited but she got nothing,missing,validation
+s405-2,written,s405,debited but she got nothing ici au quartier,missing,validation
+s405-3,written,s405,"help, debited but she got nothing là",missing,validation
+s405-4,written,s405,debited but she got nothing svp aidez moi,missing,validation
+s410-0,written,s410,momo dit envoyé mais rien chez lui,missing,train
+s410-1,written,s410,bjr momo dit envoyé mais rien chez lui,missing,train
+s410-2,written,s410,momo dit envoyé mais rien chez lui for Buea,missing,train
+s410-3,written,s410,"hello, momo dit envoyé mais rien chez lui à Douala",missing,train
+s410-4,written,s410,momo dit envoyé mais rien chez lui svp aidez moi,missing,train
+s415-0,written,s415,money no reach yi phone,missing,test
+s415-1,written,s415,svp money no reach yi phone,missing,test
+s415-2,written,s415,money no reach yi phone à Douala,missing,test
+s415-3,written,s415,"abeg, money no reach yi phone sur momo",missing,test
+s415-4,written,s415,money no reach yi phone svp aidez moi,missing,test
+s420-0,written,s420,envoi réussi le destinataire attend,missing,train
+s420-1,written,s420,hi envoi réussi le destinataire attend,missing,train
+s420-2,written,s420,envoi réussi le destinataire attend au point de vente,missing,train
+s420-3,written,s420,"pardon, envoi réussi le destinataire attend à Douala",missing,train
+s420-4,written,s420,envoi réussi le destinataire attend svp aidez moi,missing,train
+s425-0,written,s425,son solde n'a pas changé,missing,train
+s425-1,written,s425,help son solde n'a pas changé,missing,train
+s425-2,written,s425,son solde n'a pas changé à Douala,missing,train
+s425-3,written,s425,"pls, son solde n'a pas changé again",missing,train
+s425-4,written,s425,son solde n'a pas changé svp aidez moi,missing,train
+s430-0,written,s430,they took it but he got no sms,missing,train
+s430-1,written,s430,bonsoir they took it but he got no sms,missing,train
+s430-2,written,s430,they took it but he got no sms sur OM,missing,train
+s430-3,written,s430,"hello, they took it but he got no sms là",missing,train
+s430-4,written,s430,they took it but he got no sms svp aidez moi,missing,train
+s435-0,written,s435,chez moi ça passe chez elle rien,missing,test
+s435-1,written,s435,abeg chez moi ça passe chez elle rien,missing,test
+s435-2,written,s435,chez moi ça passe chez elle rien ce matin,missing,test
+s435-3,written,s435,"svp, chez moi ça passe chez elle rien sur OM",missing,test
+s435-4,written,s435,chez moi ça passe chez elle rien svp aidez moi,missing,test
+s440-0,written,s440,my aunt never see the money,missing,train
+s440-1,written,s440,bjr my aunt never see the money,missing,train
+s440-2,written,s440,my aunt never see the money depuis hier,missing,train
+s440-3,written,s440,"svp, my aunt never see the money sur OM",missing,train
+s440-4,written,s440,my aunt never see the money svp aidez moi,missing,train
+s445-0,written,s445,transfert fait mais son compte est vide,missing,train
+s445-1,written,s445,salut transfert fait mais son compte est vide,missing,train
+s445-2,written,s445,transfert fait mais son compte est vide sur momo,missing,train
+s445-3,written,s445,"abeg, transfert fait mais son compte est vide là",missing,train
+s445-4,written,s445,transfert fait mais son compte est vide svp aidez moi,missing,train
+s450-0,written,s450,pourquoi ce prélèvement sur mon envoi,fees,train
+s450-1,written,s450,bonsoir pourquoi ce prélèvement sur mon envoi,fees,train
+s450-2,written,s450,pourquoi ce prélèvement sur mon envoi again,fees,train
+s450-3,written,s450,"pardon, pourquoi ce prélèvement sur mon envoi for Buea",fees,train
+s450-4,written,s450,pourquoi ce prélèvement sur mon envoi svp aidez moi,fees,train
+s455-0,written,s455,how much to send money,fees,test
+s455-1,written,s455,svp how much to send money,fees,test
+s455-2,written,s455,how much to send money à Douala,fees,test
+s455-3,written,s455,"bonsoir, how much to send money for Buea",fees,test
+s455-4,written,s455,how much to send money svp aidez moi,fees,test
+s460-0,written,s460,frais momo trop hauts,fees,train
+s460-1,written,s460,hello frais momo trop hauts,fees,train
+s460-2,written,s460,frais momo trop hauts ce matin,fees,train
+s460-3,written,s460,"svp, frais momo trop hauts depuis hier",fees,train
+s460-4,written,s460,frais momo trop hauts svp aidez moi,fees,train
+s465-0,written,s465,una di cut money for send why,fees,validation
+s465-1,written,s465,hi una di cut money for send why,fees,validation
+s465-2,written,s465,una di cut money for send why au point de vente,fees,validation
+s465-3,written,s465,"svp, una di cut money for send why again",fees,validation
+s465-4,written,s465,una di cut money for send why svp aidez moi,fees,validation
+s470-0,written,s470,tarif pour envoyer au village,fees,train
+s470-1,written,s470,abeg tarif pour envoyer au village,fees,train
+s470-2,written,s470,tarif pour envoyer au village au point de vente,fees,train
+s470-3,written,s470,"pls, tarif pour envoyer au village à Douala",fees,train
+s470-4,written,s470,tarif pour envoyer au village svp aidez moi,fees,train
+s475-0,written,s475,frais débités deux fois,fees,train
+s475-1,written,s475,pls frais débités deux fois,fees,train
+s475-2,written,s475,frais débités deux fois sur OM,fees,train
+s475-3,written,s475,"help, frais débités deux fois again",fees,train
+s475-4,written,s475,frais débités deux fois svp aidez moi,fees,train
+s480-0,written,s480,why the extra transfer cost,fees,test
+s480-1,written,s480,hi why the extra transfer cost,fees,test
+s480-2,written,s480,why the extra transfer cost sur momo,fees,test
+s480-3,written,s480,"bjr, why the extra transfer cost au point de vente",fees,test
+s480-4,written,s480,why the extra transfer cost svp aidez moi,fees,test
+s485-0,written,s485,le transfert coûte combien,fees,train
+s485-1,written,s485,salut le transfert coûte combien,fees,train
+s485-2,written,s485,le transfert coûte combien à Douala,fees,train
+s485-3,written,s485,"pls, le transfert coûte combien au point de vente",fees,train
+s485-4,written,s485,le transfert coûte combien svp aidez moi,fees,train
+s490-0,written,s490,charge for send don increase,fees,train
+s490-1,written,s490,bonsoir charge for send don increase,fees,train
+s490-2,written,s490,charge for send don increase sur OM,fees,train
+s490-3,written,s490,"abeg, charge for send don increase depuis hier",fees,train
+s490-4,written,s490,charge for send don increase svp aidez moi,fees,train
+s495-0,written,s495,mon envoi a pris trop de frais,fees,train
+s495-1,written,s495,abeg mon envoi a pris trop de frais,fees,train
+s495-2,written,s495,mon envoi a pris trop de frais ce matin,fees,train
+s495-3,written,s495,"help, mon envoi a pris trop de frais là",fees,train
+s495-4,written,s495,mon envoi a pris trop de frais svp aidez moi,fees,train
+s500-0,written,s500,pin bloqué au kiosque,blocked,train
+s500-1,written,s500,hello pin bloqué au kiosque,blocked,train
+s500-2,written,s500,pin bloqué au kiosque for Buea,blocked,train
+s500-3,written,s500,"bonsoir, pin bloqué au kiosque ici au quartier",blocked,train
+s500-4,written,s500,pin bloqué au kiosque svp aidez moi,blocked,train
+s505-0,written,s505,too many pin attempts,blocked,validation
+s505-1,written,s505,salut too many pin attempts,blocked,validation
+s505-2,written,s505,too many pin attempts sur momo,blocked,validation
+s505-3,written,s505,"abeg, too many pin attempts depuis hier",blocked,validation
+s505-4,written,s505,too many pin attempts svp aidez moi,blocked,validation
+s510-0,written,s510,on refuse mon code après trois essais,blocked,train
+s510-1,written,s510,bonsoir on refuse mon code après trois essais,blocked,train
+s510-2,written,s510,on refuse mon code après trois essais for Buea,blocked,train
+s510-3,written,s510,"svp, on refuse mon code après trois essais sur momo",blocked,train
+s510-4,written,s510,on refuse mon code après trois essais svp aidez moi,blocked,train
+s515-0,written,s515,dem don lock my pin,blocked,train
+s515-1,written,s515,bonsoir dem don lock my pin,blocked,train
+s515-2,written,s515,dem don lock my pin sur momo,blocked,train
+s515-3,written,s515,"hello, dem don lock my pin à Douala",blocked,train
+s515-4,written,s515,dem don lock my pin svp aidez moi,blocked,train
+s520-0,written,s520,impossible de valider code bloqué,blocked,train
+s520-1,written,s520,hello impossible de valider code bloqué,blocked,train
+s520-2,written,s520,impossible de valider code bloqué ce matin,blocked,train
+s520-3,written,s520,"pardon, impossible de valider code bloqué for Buea",blocked,train
+s520-4,written,s520,impossible de valider code bloqué svp aidez moi,blocked,train
+s525-0,written,s525,mon code secret est verrouillé,blocked,train
+s525-1,written,s525,bjr mon code secret est verrouillé,blocked,train
+s525-2,written,s525,mon code secret est verrouillé again,blocked,train
+s525-3,written,s525,"pls, mon code secret est verrouillé au point de vente",blocked,train
+s525-4,written,s525,mon code secret est verrouillé svp aidez moi,blocked,train
+s530-0,written,s530,pin tries don finish,blocked,test
+s530-1,written,s530,help pin tries don finish,blocked,test
+s530-2,written,s530,pin tries don finish à Douala,blocked,test
+s530-3,written,s530,"abeg, pin tries don finish depuis hier",blocked,test
+s530-4,written,s530,pin tries don finish svp aidez moi,blocked,test
+s535-0,written,s535,mon pin ne passe plus depuis les essais,blocked,train
+s535-1,written,s535,abeg mon pin ne passe plus depuis les essais,blocked,train
+s535-2,written,s535,mon pin ne passe plus depuis les essais au point de vente,blocked,train
+s535-3,written,s535,"salut, mon pin ne passe plus depuis les essais sur momo",blocked,train
+s535-4,written,s535,mon pin ne passe plus depuis les essais svp aidez moi,blocked,train
+s540-0,written,s540,wallet locked after wrong code,blocked,test
+s540-1,written,s540,abeg wallet locked after wrong code,blocked,test
+s540-2,written,s540,wallet locked after wrong code là,blocked,test
+s540-3,written,s540,"hi, wallet locked after wrong code à Douala",blocked,test
+s540-4,written,s540,wallet locked after wrong code svp aidez moi,blocked,test
+s545-0,written,s545,comment débloquer mon code,blocked,train
+s545-1,written,s545,abeg comment débloquer mon code,blocked,train
+s545-2,written,s545,comment débloquer mon code à Douala,blocked,train
+s545-3,written,s545,"hello, comment débloquer mon code ce matin",blocked,train
+s545-4,written,s545,comment débloquer mon code svp aidez moi,blocked,train
+s550-0,written,s550,je veux modifier mon code,change,train
+s550-1,written,s550,pardon je veux modifier mon code,change,train
+s550-2,written,s550,je veux modifier mon code ici au quartier,change,train
+s550-3,written,s550,"svp, je veux modifier mon code au point de vente",change,train
+s550-4,written,s550,je veux modifier mon code svp aidez moi,change,train
+s555-0,written,s555,how to change my pin,change,train
+s555-1,written,s555,hello how to change my pin,change,train
+s555-2,written,s555,how to change my pin depuis hier,change,train
+s555-3,written,s555,"pls, how to change my pin for Buea",change,train
+s555-4,written,s555,how to change my pin svp aidez moi,change,train
+s560-0,written,s560,je cherche le menu modifier pin,change,train
+s560-1,written,s560,pls je cherche le menu modifier pin,change,train
+s560-2,written,s560,je cherche le menu modifier pin ici au quartier,change,train
+s560-3,written,s560,"bonsoir, je cherche le menu modifier pin sur OM",change,train
+s560-4,written,s560,je cherche le menu modifier pin svp aidez moi,change,train
+s565-0,written,s565,a wan put new code,change,test
+s565-1,written,s565,help a wan put new code,change,test
+s565-2,written,s565,a wan put new code depuis hier,change,test
+s565-3,written,s565,"pardon, a wan put new code for Buea",change,test
+s565-4,written,s565,a wan put new code svp aidez moi,change,test
+s570-0,written,s570,besoin d'un autre code secret,change,validation
+s570-1,written,s570,pls besoin d'un autre code secret,change,validation
+s570-2,written,s570,besoin d'un autre code secret depuis hier,change,validation
+s570-3,written,s570,"pardon, besoin d'un autre code secret sur momo",change,validation
+s570-4,written,s570,besoin d'un autre code secret svp aidez moi,change,validation
+s575-0,written,s575,je veux remplacer le pin momo,change,train
+s575-1,written,s575,svp je veux remplacer le pin momo,change,train
+s575-2,written,s575,je veux remplacer le pin momo sur OM,change,train
+s575-3,written,s575,"abeg, je veux remplacer le pin momo again",change,train
+s575-4,written,s575,je veux remplacer le pin momo svp aidez moi,change,train
+s580-0,written,s580,where can I set another pin,change,train
+s580-1,written,s580,svp where can I set another pin,change,train
+s580-2,written,s580,where can I set another pin for Buea,change,train
+s580-3,written,s580,"pardon, where can I set another pin au point de vente",change,train
+s580-4,written,s580,where can I set another pin svp aidez moi,change,train
+s585-0,written,s585,on peut changer le code au kiosque,change,test
+s585-1,written,s585,hello on peut changer le code au kiosque,change,test
+s585-2,written,s585,on peut changer le code au kiosque à Douala,change,test
+s585-3,written,s585,"hi, on peut changer le code au kiosque là",change,test
+s585-4,written,s585,on peut changer le code au kiosque svp aidez moi,change,test
+s590-0,written,s590,a want change my secret number,change,train
+s590-1,written,s590,bonsoir a want change my secret number,change,train
+s590-2,written,s590,a want change my secret number à Douala,change,train
+s590-3,written,s590,"hi, a want change my secret number depuis hier",change,train
+s590-4,written,s590,a want change my secret number svp aidez moi,change,train
+s595-0,written,s595,nouveau pin comment faire,change,train
+s595-1,written,s595,hi nouveau pin comment faire,change,train
+s595-2,written,s595,nouveau pin comment faire au point de vente,change,train
+s595-3,written,s595,"pardon, nouveau pin comment faire depuis hier",change,train
+s595-4,written,s595,nouveau pin comment faire svp aidez moi,change,train
