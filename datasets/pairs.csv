@@ -1,61 +1,61 @@
-left,right,rating
-glad,happy,similar
-man,woman,related
-pikin,law,unrelated
-law,heaven,unrelated
-answer,explain,similar
-prayer,day,unrelated
-broda,earth,unrelated
-lie,head,unrelated
-fight,war,related
-learn,city,unrelated
-choose,road,
-mistake,heart,
-fain,prison,
-broda,sista,
-tich,congregation,
-correct,right,
-tink,understand,
-pikin,boy,
-strong,town,
-papa,mami,
-answer,skin,
-trust,faith,
-papa,song,
-hear,tree,
-true,truth,
-bless,sea,
-law,rule,
-learn,study,
-fear,worry,
-glad,grong,
-bless,blessing,
-choose,decide,
-prayer,pray,
-true,psalm,
-helep,support,
-tok,money,
-buk,hand,
-helep,meeting,
-start,water,
-giv,send,
-bad,school,
-fain,good,
-wok,job,
-tok,sei,
-correct,number,
-fear,bread,
-man,kingdom,
-buk,baibul,
-trust,famili,
-strong,power,
-tich,train,
-lie,lai,
-giv,name,
-mistake,sin,
-start,stat,
-fight,kontri,
-bad,wicked,
-hear,listen,
-wok,body,
-tink,house,
+left,right,rating,source,reason
+glad,happy,similar,reviewer,Direct rating from the first ten pairs.
+man,woman,related,reviewer,Direct rating from the first ten pairs.
+pikin,law,unrelated,reviewer,Direct rating from the first ten pairs.
+law,heaven,unrelated,reviewer,Direct rating from the first ten pairs.
+answer,explain,similar,reviewer,Direct rating from the first ten pairs.
+prayer,day,unrelated,reviewer,Direct rating from the first ten pairs.
+broda,earth,unrelated,reviewer,Direct rating from the first ten pairs.
+lie,head,unrelated,reviewer,Direct rating from the first ten pairs.
+fight,war,related,reviewer,Direct rating from the first ten pairs.
+learn,city,unrelated,reviewer,Direct rating from the first ten pairs.
+choose,road,unrelated,assistant,"A road can be chosen, but the verb applies to many objects."
+mistake,heart,unrelated,assistant,An error and a body part share no core meaning.
+fain,prison,unrelated,assistant,A favourable description and a place of confinement are separate concepts.
+broda,sista,related,assistant,Sibling roles follow the same contrast as man and woman.
+tich,congregation,unrelated,assistant,A congregation is one possible audience for teaching. The link depends on the setting.
+correct,right,similar,assistant,Both can describe an accurate answer.
+tink,understand,related,assistant,Thinking about something does not guarantee understanding it.
+pikin,boy,related,assistant,Pikin can refer to any child. Boy narrows the sense by gender.
+strong,town,unrelated,assistant,A quality and a settlement have no inherent link.
+papa,mami,related,assistant,The two parental roles parallel the contrast in man and woman.
+answer,skin,unrelated,assistant,A reply and a body surface have separate senses.
+trust,faith,similar,assistant,Both can mean confidence in someone.
+papa,song,unrelated,assistant,Being a father has no inherent link to a song.
+hear,tree,unrelated,assistant,"A sound can come from a tree, but the link needs a particular scene."
+true,truth,similar,assistant,"Both express what is factual, with a change in grammatical form."
+bless,sea,unrelated,assistant,A blessing and a body of water can share a story without sharing meaning.
+law,rule,similar,assistant,Both can express a requirement governing conduct.
+learn,study,similar,assistant,Both can describe working to acquire knowledge.
+fear,worry,related,assistant,Immediate fear and concern about a possible outcome overlap but describe different feelings.
+glad,grong,unrelated,assistant,Happiness differs from the ground or earth sense of grong.
+bless,blessing,related,assistant,The act of blessing and the benefit received are linked as action and result.
+choose,decide,similar,assistant,Both can describe settling on one option.
+prayer,pray,similar,assistant,Both can refer to the same act of praying.
+true,psalm,unrelated,assistant,"Truth is a possible judgement about a psalm, not its meaning."
+helep,support,similar,assistant,Both can mean giving assistance.
+tok,money,unrelated,assistant,Money is one of many possible topics of conversation.
+buk,hand,unrelated,assistant,Holding a book is a possible use of a hand.
+helep,meeting,unrelated,assistant,Someone may assist at a meeting. The connection depends on context.
+start,water,unrelated,assistant,Beginning an action has no inherent link to water.
+giv,send,related,assistant,Sending something need not transfer ownership as giving usually does.
+bad,school,unrelated,assistant,Bad can describe many places and carries no school-specific sense.
+fain,good,similar,assistant,In a favourable assessment both can mean good or satisfactory.
+wok,job,similar,assistant,Both can mean employment. Lowercasing also mixes in the biblical name Job.
+tok,sei,related,assistant,Both can occur in reported speech. In tok sei the second form often introduces the clause.
+correct,number,unrelated,assistant,Accuracy can describe a number but the meanings are independent.
+fear,bread,unrelated,assistant,An emotion and a food have no inherent connection.
+man,kingdom,unrelated,assistant,"A man may live in a kingdom, but the words describe different concepts."
+buk,baibul,related,assistant,The Bible is one particular book. The category is broader.
+trust,famili,unrelated,assistant,Trust within a family is possible but depends on the relationship.
+strong,power,related,assistant,Strength and power overlap but power also covers authority.
+tich,train,similar,assistant,Both can describe instructing someone in a skill.
+lie,lai,similar,assistant,Both spellings occur in the sense of telling an untruth.
+giv,name,unrelated,assistant,"Giving a name is a familiar phrase, but the two words do different work."
+mistake,sin,related,assistant,Both can describe wrongdoing. A sin adds a moral or religious judgement.
+start,stat,similar,assistant,Stat occurs as a spelling of start in the sense of beginning.
+fight,kontri,unrelated,assistant,A country may be the setting of a fight. That link depends on the story.
+bad,wicked,similar,assistant,Both can condemn behaviour in the moral sense of bad.
+hear,listen,similar,assistant,In the sense of paying attention to a speaker both can describe listening. Hearing can also be accidental.
+wok,body,unrelated,assistant,"Work may involve physical effort, but body has a separate meaning."
+tink,house,unrelated,assistant,"A house can be the object of a thought, as can many things."

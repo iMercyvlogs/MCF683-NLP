@@ -30,7 +30,7 @@ See [dataset notes and attribution](datasets/README.md) for the sampling decisio
 
 A source label is a working assumption. Only actual independent readers can supply human agreement. Projects 3A and 4B retain provisional scenario and publisher labels. Each reader needs the same 100 examples and separate decision columns. The review code checks their IDs before calculating agreement. Project 4B needs the local text snapshot for this step.
 
-The [5A pair sheet](datasets/pairs.csv) contains 10 ratings from one reviewer and 50 open rows. Use **similar**, **unrelated** or **related** for an association that should be set aside. Only a complete, balanced validation can replace the initial 30/30 comparison. Ratings of **good**, **mixed** or **wrong** belong in the private neighbour sheet. A person who has seen the proposed labels or model names should disclose this. Provisional scores are exploratory.
+The [5A pair sheet](datasets/pairs.csv) contains 10 direct ratings and 50 provisional AI assessments. The source column keeps them separate. Use **similar**, **unrelated** or **related** for an association that should be set aside. The original 30/30 comparison remains a separate baseline. Ratings of **good**, **mixed** or **wrong** belong in the private neighbour sheet. A person who has seen the proposed labels or model names should disclose this. Provisional scores are exploratory.
 
 ## Classroom demonstration
 
