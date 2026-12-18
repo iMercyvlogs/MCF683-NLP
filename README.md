@@ -10,26 +10,28 @@ Five Cameroonian case studies from Weeks 1 to 5. Each folder contains one Jupyte
 | 4 | [4B · Radio archive](Project-4B/project.ipynb) | Is a neural classifier worth using for topic search? |
 | 5 | [5A · Word embeddings](Project-5A/project.ipynb) | What do the nearest words tell us about this corpus? |
 
-## Reproduce the experiments
+## Run the notebooks
 
-Use Python 3.12 on Linux with a CPU. Create a virtual environment and install the versions in [requirements.txt](requirements.txt) with pip. Open the repository in a Jupyter-compatible editor, select that environment as the kernel and start a fresh kernel for each notebook. Set PYTHONHASHSEED to 42 before launching Jupyter for the closest reproduction of the embedding run. Run the cells from the top. The working directory can be the repository or the project folder.
+Download the [repository ZIP](https://github.com/iMercyvlogs/MCF683-NLP/archive/refs/heads/main.zip), extract it and keep the folders together. The tested setup uses Python 3.12 on Linux with CPU PyTorch. From the repository root, create a virtual environment with `python3.12 -m venv .venv`, activate it with `source .venv/bin/activate`, then install the pinned packages with `python -m pip install -r requirements.txt`. The package installation needs internet access. Select this environment in a Jupyter-compatible editor. Start a fresh kernel in each project and run all cells in order. For repeatable embeddings, set PYTHONHASHSEED to 42 before starting Jupyter.
 
-The first run requires internet access. The notebooks cache the downloads and review sheets in the ignored `private/` directory. Keep that folder on your computer. The recorded results reflect the specified sources and splits. Do not tune on the test sets.
+The default path uses [the included data](datasets/) without model or dataset downloads. The notebooks write local files in the ignored private folder. Setting `rebuild = True` in the setup cell switches to the source path described below. Keep all personal or restricted material out of version control.
 
-| Input | Preparation and limits |
-| --- | --- |
-| 1A | Place the course file `reviews.csv` in `private/`. It must contain the original 120 IDs, two labels, text, group and source. The original contributor count, consent and independence of labels are unknown. The notebook lists disagreements by ID. |
-| 2B and 5A | Both use the same pinned [MT560 release](https://huggingface.co/datasets/michsethowusu/english-cameroon-pidgin_sentence-pairs_mt560), by michsethowusu, CC BY 4.0. The notebooks extract and normalise the wes column. Project 2B learns BPE on the training partition. Project 5A uses the full cleaned sample and an additional spelling table. |
-| 3A | A fixed sample of [PolyAI BANKING77](https://huggingface.co/datasets/PolyAI/banking77) under CC BY 4.0 is mixed with written scenarios. Numbers and email addresses in bank text are masked. There was no collection from individual customers. |
-| 4B | The source is the public [Cameroon Tribune](https://www.cameroon-tribune.cm/) section index. The private snapshot has 600 distinct article IDs. New items change page order, so a new crawl produces a comparable sample. Check site terms and keep excerpts private. |
-| 5A | The English comparison uses [Stanford GloVe](https://nlp.stanford.edu/projects/glove/) distributed through Gensim. Unknown spellings count against coverage. The similarity comparison uses shared pairs only. |
+| Project | What runs from the public copy | Optional source path |
+| --- | --- | --- |
+| 1A | Recalculate label agreement, all scores and error categories for 120 records using saved SST-2 predictions. | For fresh model inference, place the original course reviews.csv in private/. The contributor count, consent and independence of the labels are unknown. |
+| 2B | Train all three tokenisers. Recalculate multilingual fertility using saved XLM-R pieces. | Fetch the original parallel corpus and the pinned XLM-R tokenizer. |
+| 3A | Train four classifiers on 600 messages and check the stored split. | Recreate the examples from BANKING77 and written scenarios. |
+| 4B | Fit the baseline and all three neural models on the 600-row feature matrix. | Use an authorised private/segments.csv with id, label and text to fit the vocabulary again and prepare blind reader sheets. |
+| 5A | Train both embeddings, project 300 words and score the original candidate pairs with the included GloVe subset. | Fetch the corpus and full GloVe archive. |
 
-## What needs human review
+See [dataset notes and attribution](datasets/README.md) for the sampling decisions, usage limits and local sources.
 
-The current scores for 3A and 4B use source or scenario labels. Each project generates two local CSVs with identical 100-item samples. Give each consenting adult reader one file and the class definitions, keeping their decisions independent. Enter a class key in every decision field, save without changing IDs and rerun the agreement cell. Resolve ambiguous cases before describing the labels as validated.
+## Review status
 
-For 5A, a fluent Cameroon Pidgin speaker should review `pairs.csv` and `neighbours.csv`. Record **similar** or **unrelated** for each pair and **good**, **mixed** or **wrong** for each list. If the reviewed pairs do not give 30 of each kind, replace disputed candidates and regenerate the sheet. The saved results use proposed pair labels and leave speaker ratings open.
+A source label is a working assumption. Only actual independent readers can supply human agreement. Projects 3A and 4B retain provisional scenario and publisher labels. Each reader needs the same 100 examples and separate decision columns. The review code checks their IDs before calculating agreement. Project 4B needs the local text snapshot for this step.
+
+The [5A pair sheet](datasets/pairs.csv) is shuffled. Use **similar**, **unrelated** or **related** for an association that should be set aside. Only a complete, balanced validation can replace the initial 30/30 comparison. Ratings of **good**, **mixed** or **wrong** belong in the private neighbour sheet. A person who has seen the proposed labels or model names should disclose this. Provisional scores are exploratory.
 
 ## Classroom demonstration
 
-Allow ten minutes per project. Spend one minute on the question, two on data provenance, three on the key computation, two on the result table or figure and two on failure cases. Use the saved outputs for the longest training cells. The notebooks are classroom experiments. No service is deployed.
+Start with the question and provenance. Run the main computation and explain the table or plot. Finish with the three failure cases and a practical limit on the result.
